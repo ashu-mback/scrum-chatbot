@@ -1,0 +1,137 @@
+{
+  "file_name": "stories.csv",
+  "total_rows": 95,
+  "columns": [
+    {
+      "name": "ID",
+      "filter": false
+    },
+    {
+      "name": "Title",
+      "filter": true,
+      "unique_values": [
+        "d1",
+        "Example User Story",
+        "User Story -Demo with Debashis",
+        "User Story -Demo with Ryan",
+        "dummy user story"
+      ]
+    },
+    {
+      "name": "State",
+      "filter": true,
+      "unique_values": [
+        "New",
+        "Active",
+        "Closed"
+      ]
+    },
+    {
+      "name": "Assigned To",
+      "filter": true,
+      "unique_values": [
+        "Anand, Ashish",
+        "Unassigned",
+        "Gunda, Santosh",
+        "Patro, Shruti(Global-V)",
+        "Pandey, Roshan"
+      ]
+    },
+    {
+      "name": "Sprint",
+      "filter": true,
+      "unique_values": [
+        "Sprint 2025_5",
+        "Sprint 2025_4",
+        "Sprint 2025_1",
+        "Sprint 2025_3",
+        "Sprint 2025_2"
+      ]
+    },
+    {
+      "name": "Iteration Path",
+      "filter": false
+    },
+    {
+      "name": "Story Points",
+      "filter": true,
+      "unique_values": [
+        "0.0",
+        "5.0",
+        "3.0"
+      ]
+    },
+    {
+      "name": "Priority",
+      "filter": true,
+      "unique_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "Original Estimate (Hours)",
+      "filter": true,
+      "unique_values": [
+        "0"
+      ]
+    },
+    {
+      "name": "Remaining Work (Hours)",
+      "filter": true,
+      "unique_values": [
+        "0"
+      ]
+    },
+    {
+      "name": "Completed Work (Hours)",
+      "filter": true,
+      "unique_values": [
+        "0"
+      ]
+    },
+    {
+      "name": "Created Date",
+      "filter": false
+    },
+    {
+      "name": "Closed Date",
+      "filter": false
+    },
+    {
+      "name": "Activated Date",
+      "filter": false
+    },
+    {
+      "name": "Resolved Date",
+      "filter": false
+    },
+    {
+      "name": "Area Path",
+      "filter": false
+    },
+    {
+      "name": "Tags",
+      "filter": true,
+      "unique_values": [
+        "Logistics",
+        "Development; Sprint5",
+        "AI; Backend; Chatbot; NLP",
+        "Analytics; Dashboard; Frontend",
+        "Lighthouse MAZ"
+      ]
+    },
+    {
+      "name": "Risk",
+      "filter": true,
+      "unique_values": []
+    },
+    {
+      "name": "Value Area",
+      "filter": true,
+      "unique_values": [
+        "Business"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Read(//mnt/c/Users/itsas/OneDrive/Desktop/mback/scrum_v2/**)",
+      "Read(//mnt/c/Users/itsas/OneDrive/Desktop/mback/new_scrum/components/**)",
+      "Read(//mnt/c/Users/itsas/OneDrive/Desktop/mback/new_scrum/.streamlit/**)",
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(pip3 list:*)",
+      "Bash(chmod:*)",
+      "Bash(rm:*)",
+      "Bash(git checkout:*)",
+      "Bash(find:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

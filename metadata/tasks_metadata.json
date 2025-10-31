@@ -1,0 +1,179 @@
+{
+  "file_name": "tasks.csv",
+  "total_rows": 231,
+  "columns": [
+    {
+      "name": "Epic ID",
+      "filter": false
+    },
+    {
+      "name": "Epic Title",
+      "filter": true,
+      "unique_values": [
+        "Chatbot- Automated",
+        "Logistics - Automation & Support",
+        "Finance - Project Understanding",
+        "GMLP - Migration",
+        "Logistics - GenAI"
+      ]
+    },
+    {
+      "name": "Feature ID",
+      "filter": false
+    },
+    {
+      "name": "Feature Title",
+      "filter": true,
+      "unique_values": [
+        "Feature - Automated",
+        "D0 Deployment: Belgium",
+        "Finance - Understanding the existing framework",
+        "Support",
+        "Finance (MLP Migration) - 2025"
+      ]
+    },
+    {
+      "name": "User Story ID",
+      "filter": false
+    },
+    {
+      "name": "User Story Title",
+      "filter": true,
+      "unique_values": [
+        "dummy user story",
+        "Implement chatbot natural language processing",
+        "Adhoc tasks - sprint 4",
+        "D0 BE - New Infra setup",
+        "Finance project understanding"
+      ]
+    },
+    {
+      "name": "Task ID",
+      "filter": false
+    },
+    {
+      "name": "Task Title",
+      "filter": true,
+      "unique_values": [
+        "q1sf",
+        "Example Task",
+        "chatbot tasks",
+        "Implement API endpoint for user authentication",
+        "ADO automated"
+      ]
+    },
+    {
+      "name": "State",
+      "filter": true,
+      "unique_values": [
+        "New",
+        "Active",
+        "Closed"
+      ]
+    },
+    {
+      "name": "Assigned To",
+      "filter": true,
+      "unique_values": [
+        "Unassigned",
+        "Anand, Ashish",
+        "Patro, Shruti(Global-V)",
+        "Gunda, Santosh",
+        "Sri Hari"
+      ]
+    },
+    {
+      "name": "Sprint",
+      "filter": true,
+      "unique_values": [
+        "Sprint 2025_5",
+        "Sprint 2025_4",
+        "Sprint 2025_1",
+        "Sprint 2025_3",
+        "ProductBacklog-Logistics"
+      ]
+    },
+    {
+      "name": "Iteration Path",
+      "filter": false
+    },
+    {
+      "name": "Area Path",
+      "filter": false
+    },
+    {
+      "name": "Original Estimate (Hours)",
+      "filter": true,
+      "unique_values": [
+        "8.0",
+        "4.0",
+        "0.0",
+        "24.0",
+        "10.0"
+      ]
+    },
+    {
+      "name": "Remaining Work (Hours)",
+      "filter": true,
+      "unique_values": [
+        "0.0",
+        "4.0",
+        "8.0",
+        "12.0",
+        "6.0"
+      ]
+    },
+    {
+      "name": "Completed Work (Hours)",
+      "filter": true,
+      "unique_values": [
+        "0.0",
+        "12.0",
+        "4.0",
+        "3.0",
+        "6.0"
+      ]
+    },
+    {
+      "name": "Priority",
+      "filter": true,
+      "unique_values": [
+        "2"
+      ]
+    },
+    {
+      "name": "Activity",
+      "filter": true,
+      "unique_values": [
+        "Development"
+      ]
+    },
+    {
+      "name": "Created Date",
+      "filter": false
+    },
+    {
+      "name": "Activated Date",
+      "filter": false
+    },
+    {
+      "name": "Closed Date",
+      "filter": false
+    },
+    {
+      "name": "Tags",
+      "filter": true,
+      "unique_values": [
+        "API; Backend",
+        "API; Authentication; Backend",
+        "Lighthouse MAZ",
+        "Lighthouse; Lighthouse MAZ",
+        "spillover"
+      ]
+    },
+    {
+      "name": "Description",
+      "filter": false
+    }
+  ]
+}

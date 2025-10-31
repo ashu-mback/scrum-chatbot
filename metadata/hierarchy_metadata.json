@@ -1,0 +1,106 @@
+{
+  "file_name": "hierarchy.csv",
+  "total_rows": 83,
+  "columns": [
+    {
+      "name": "Epic ID",
+      "filter": false
+    },
+    {
+      "name": "Epic Title",
+      "filter": true,
+      "unique_values": [
+        "Chatbot- Automated",
+        "Finance - OTC",
+        "Logistics - GenAI",
+        "Finance - EWS (Scaling & Enhancements)",
+        "Finance - Project Understanding"
+      ]
+    },
+    {
+      "name": "Epic State",
+      "filter": true,
+      "unique_values": [
+        "New"
+      ]
+    },
+    {
+      "name": "Feature ID",
+      "filter": false
+    },
+    {
+      "name": "Feature Title",
+      "filter": true,
+      "unique_values": [
+        "Feature - Automated",
+        "OTC Hub KT & Plan (Scope & Timeline, RACI)",
+        "Check & Coach",
+        "Transport Alerts",
+        "EWS Scaling "
+      ]
+    },
+    {
+      "name": "Feature State",
+      "filter": true,
+      "unique_values": [
+        "New",
+        "Active",
+        "Closed"
+      ]
+    },
+    {
+      "name": "Story ID",
+      "filter": false
+    },
+    {
+      "name": "Story Title",
+      "filter": true,
+      "unique_values": [
+        "Implement chatbot natural language processing",
+        "User Story -Demo with Debashis",
+        "User Story -Demo with Ryan",
+        "dummy user story",
+        "Example User Story"
+      ]
+    },
+    {
+      "name": "Story State",
+      "filter": true,
+      "unique_values": [
+        "New",
+        "Active",
+        "Closed"
+      ]
+    },
+    {
+      "name": "Story Assigned To",
+      "filter": true,
+      "unique_values": [
+        "Anand, Ashish",
+        "Unassigned",
+        "Sri Hari",
+        "Patro, Shruti(Global-V)",
+        "Pandey, Roshan"
+      ]
+    },
+    {
+      "name": "Area Path",
+      "filter": false
+    },
+    {
+      "name": "Iteration Path",
+      "filter": false
+    },
+    {
+      "name": "Story URL",
+      "filter": true,
+      "unique_values": [
+        "https://dev.azure.com/Ops-Analytics/Product Team/_workitems/edit/18876",
+        "https://dev.azure.com/Ops-Analytics/Product Team/_workitems/edit/18881",
+        "https://dev.azure.com/Ops-Analytics/Product Team/_workitems/edit/18880",
+        "https://dev.azure.com/Ops-Analytics/Product Team/_workitems/edit/18877",
+        "https://dev.azure.com/Ops-Analytics/Product Team/_workitems/edit/18882"
+      ]
+    }
+  ]
+}

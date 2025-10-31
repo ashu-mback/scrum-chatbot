@@ -1,0 +1,21 @@
+# Core dependencies
+streamlit>=1.29.0
+duckdb>=0.9.0
+pandas>=2.0.0
+requests>=2.31.0
+tqdm>=4.66.0
+
+# Analytics & Charts
+plotly>=5.18.0
+
+# NLU & AI (for natural language understanding)
+# Compatible versions based on your installed packages
+langchain==1.0.2
+langchain-openai==1.0.1
+openai==2.6.1
+langchain-core>=0.3.0
+tiktoken>=0.8.0
+pydantic>=2.0.0
+python-dotenv>=1.0.1
+
+
